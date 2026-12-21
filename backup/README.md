@@ -1,16 +1,12 @@
-# Sao lưu tệp quan trọng từ Joy's Brain
+# Sao lưu tài liệu làm việc của dự án
 
 Ngày sao lưu: 2026-12-21
 
-Đã loại bỏ: hồ sơ/case của bé, tên thật, số điện thoại, ảnh, số tài khoản của học viên và phụ huynh. `Hồ sơ học sinh/_TEMPLATE.md` chỉ là mẫu trống.
+Chỉ gồm tài liệu sẽ dùng trong dự án. Không có thông tin học viên hay phụ huynh.
 
-## Danh sách tệp
-- CLAUDE.md (luật vault)
-- 2.Wiki/index.md
-- 2.Wiki/Công việc/Chiến lược nội dung 2026.md
-- 2.Wiki/Công việc/Hồ sơ học sinh.md
-- 2.Wiki/Công việc/Hồ sơ học sinh/_TEMPLATE.md
-- 2.Wiki/Quy trình/Bộ 60 ngày luyện nói tiếng Anh.md
-- 2.Wiki/Quy trình/Truyền miệng phụ huynh.md
-- 2.Wiki/Quy trình/Xử lý từ chối khách hàng.md
-- 1.Raw/Chuyên môn/bộ 60 ngày luyện nói đầy đủ.docx
+- hien-chuong/2-CLAUDE-vault-Joys-Brain.md
+- hien-chuong/4-CLAUDE-public-repo.md
+- hien-chuong/5-CLAUDE-Tro-ly-Family-Wellness.md
+- mau/Bộ 60 ngày luyện nói tiếng Anh.md
+- mau/bộ 60 ngày luyện nói đầy đủ.docx
+- mau/Hồ-sơ-học-sinh_TEMPLATE.md (mẫu trống)
